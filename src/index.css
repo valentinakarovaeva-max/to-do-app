@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+
+.app {
+  max-width: 550px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px 20px 20px 25px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.15);
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.progress-text {
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.progress-bar-bg {
+  width: 100%;
+  height: 6px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 22px;
+}
+
+.progress-bar-fill {
+  height: 6px;
+  background: #3498db;
+  border-radius: 4px;
+  transition: width 0.3s;
+}
+
+/* input секция — чуть сдвинута */
+.input-section {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  margin-left: 3px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 9px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-section input:focus {
+  border-color: #3498db;
+}
+
+.btn-add {
+  padding: 9px 18px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-add:hover {
+  background: #2980b9;
+}
+
+/* фильтры — немного не по центру */
+.filters {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+  margin-left: 12px;
+}
+
+.filters button {
+  padding: 5px 14px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #555;
+}
+
+.filters button.active {
+  background: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
+/* список задач */
+.todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* элемент задачи — чуть смещён вправо */
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fafafa;
+  margin-left: 5px;
+}
+
+.todo-item.completed {
+  background: #f0fff0;
+  border-color: #b2dfdb;
+}
+
+.todo-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #27ae60;
+}
+
+.todo-item span {
+  flex: 1;
+  font-size: 14px;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.btn-delete {
+  padding: 4px 10px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-delete:hover {
+  background: #c0392b;
+}
+
+/* статистика — немного уехала влево */
+.stats {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #666;
+  text-align: left;
+  margin-left: -2px;
+  padding-left: 8px;
+  border-left: 3px solid #3498db;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #aaa;
+  font-size: 14px;
+  padding: 20px 0;
+}
